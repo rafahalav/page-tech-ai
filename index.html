@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Rafael Halav — Tecnologia, inteligência artificial, desenvolvimento de software e engenharia.">
+  <title>Rafael Halav | Technology & Artificial Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Rafael Halav — início">
+      <span class="brand-name">RAFAEL HALAV</span>
+      <span class="brand-tag">TECHNOLOGY <i>&</i> ARTIFICIAL INTELLIGENCE</span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#about" data-i18n="navAbout">Sobre</a>
+      <a href="#expertise" data-i18n="navExpertise">Competências</a>
+      <a href="#services" data-i18n="navServices">Serviços</a>
+      <a href="#projects" data-i18n="navProjects">Projetos</a>
+      <a href="#contact" data-i18n="navContact">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="languageToggle" aria-label="Switch language">EN</button>
+      <a class="header-cta" href="#contact" data-i18n="talk">Vamos conversar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="assets/hero-banner.png" alt="Rafael em um ambiente profissional de tecnologia">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">TECNOLOGIA • IA • ENGENHARIA</span></p>
+        <h1 data-i18n="heroTitle">Experiência que conecta<br><span>tecnologia e soluções.</span></h1>
+        <p class="hero-lead" data-i18n="heroLead">Uma trajetória construída na prática, conectando engenharia, infraestrutura, desenvolvimento de software e inteligência artificial.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-i18n="seeProjects">Explorar projetos <span>↗</span></a>
+          <a class="button button-ghost" href="#contact" data-i18n="contactMe">Entrar em contato</a>
+        </div>
+        <div class="hero-proof">
+          <div><strong>25+</strong><span data-i18n="years">anos de experiência profissional</span></div>
+          <div class="proof-line"></div>
+          <div><strong>TECH</strong><span data-i18n="practice">conhecimento aplicado na prática</span></div>
+        </div>
+      </div>
+      <div class="hero-corner">01 <span>/</span> 07</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / <span data-i18n="aboutKicker">SOBRE MIM</span></div>
+      <div class="intro-grid">
+        <h2 data-i18n="aboutTitle">Uma carreira em evolução.<br><span>Uma visão multidisciplinar.</span></h2>
+        <div class="intro-copy">
+          <p data-i18n="aboutText">Minha trajetória profissional reúne mais de 25 anos de experiência prática em diferentes áreas técnicas — da elétrica e manutenção industrial às telecomunicações, infraestrutura de TI, instrução técnica e desenvolvimento de soluções com software e inteligência artificial.</p>
+          <p data-i18n="aboutText2">Hoje, concentro essa experiência na criação de ferramentas, automações e aplicações que aproximam tecnologia de problemas reais.</p>
+          <a class="text-link" href="#expertise" data-i18n="discover">Conheça minhas competências <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise section-wrap" id="expertise">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / <span data-i18n="expertiseKicker">ÁREAS DE ATUAÇÃO</span></div><h2 data-i18n="expertiseTitle">Conhecimento conectado.</h2></div>
+        <p data-i18n="expertiseLead">Diferentes disciplinas, uma abordagem: entender o problema e construir soluções.</p>
+      </div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><span class="card-number">01</span><div class="line-icon">⌘</div><h3 data-i18n="exp1Title">Software & Automação</h3><p data-i18n="exp1Text">Desenvolvimento com Python, aplicações web, automação de tarefas e ferramentas orientadas a necessidades práticas.</p><div class="tags">PYTHON <b>·</b> WEB <b>·</b> LINUX</div></article>
+        <article class="expertise-card"><span class="card-number">02</span><div class="line-icon">◈</div><h3 data-i18n="exp2Title">Inteligência Artificial</h3><p data-i18n="exp2Text">Aplicações com modelos de IA, integração de APIs, engenharia de prompts e avaliação de respostas.</p><div class="tags">LLMs <b>·</b> APIs <b>·</b> PROMPTING</div></article>
+        <article class="expertise-card"><span class="card-number">03</span><div class="line-icon">⌁</div><h3 data-i18n="exp3Title">Infraestrutura & TI</h3><p data-i18n="exp3Text">Linux, suporte técnico, diagnóstico, troubleshooting e fundamentos de infraestrutura e redes.</p><div class="tags">LINUX <b>·</b> NETWORKS <b>·</b> IT</div></article>
+        <article class="expertise-card"><span class="card-number">04</span><div class="line-icon">⌬</div><h3 data-i18n="exp4Title">Engenharia & Telecom</h3><p data-i18n="exp4Text">Experiência em sistemas elétricos, manutenção industrial, telecomunicações e fibra óptica.</p><div class="tags">ELECTRICAL <b>·</b> TELECOM <b>·</b> FIBER</div></article>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 / <span data-i18n="servicesKicker">COMO POSSO AJUDAR</span></div><h2 data-i18n="servicesTitle">Serviços & soluções.</h2></div>
+        <p data-i18n="servicesLead">Apoio técnico e desenvolvimento orientados por contexto, clareza e viabilidade.</p>
+      </div>
+      <div class="service-list">
+        <article><span>01</span><div><h3 data-i18n="service1Title">Desenvolvimento de aplicações</h3><p data-i18n="service1Text">Ferramentas, aplicações web e automações sob medida.</p></div><span class="service-arrow">↗</span></article>
+        <article><span>02</span><div><h3 data-i18n="service2Title">Soluções com inteligência artificial</h3><p data-i18n="service2Text">Prototipagem, integração de APIs e fluxos de trabalho assistidos por IA.</p></div><span class="service-arrow">↗</span></article>
+        <article><span>03</span><div><h3 data-i18n="service3Title">Suporte e diagnóstico de TI</h3><p data-i18n="service3Text">Análise técnica, troubleshooting e orientação em ambientes Linux e infraestrutura.</p></div><span class="service-arrow">↗</span></article>
+        <article><span>04</span><div><h3 data-i18n="service4Title">Documentação técnica</h3><p data-i18n="service4Text">Documentação, relatórios, revisão técnica e organização de conhecimento.</p></div><span class="service-arrow">↗</span></article>
+      </div>
+      <p class="small-note" data-i18n="serviceNote">Os serviços são definidos conforme o escopo, os requisitos e a viabilidade de cada projeto.</p>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="section-heading">
+        <div><div class="section-kicker">04 / <span data-i18n="projectsKicker">TRABALHOS SELECIONADOS</span></div><h2 data-i18n="projectsTitle">Projetos autorais.</h2></div>
+        <a class="text-link" href="https://github.com/rafahalav" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span>01 / CODE ANALYSIS</span><span class="project-mark">CA</span></div><h3>Cipher Audit</h3><p data-i18n="cipherText">Projeto voltado à análise e auditoria de código, com foco em identificar problemas, riscos e oportunidades de melhoria.</p><div class="project-bottom"><span>CODE REVIEW · SECURITY</span><a href="https://github.com/rafahalav/cipher-audit" target="_blank" rel="noopener noreferrer" aria-label="Abrir Cipher Audit no GitHub">↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span>02 / GENERATIVE AI</span><span class="project-mark">TF</span></div><h3>TextForge AI</h3><p data-i18n="textforgeText">Laboratório pessoal de IA generativa para criação e organização de conteúdo.</p><div class="project-bottom"><span>PYTHON · STREAMLIT · GROQ</span><a href="https://github.com/rafahalav/textforge-ai" target="_blank" rel="noopener noreferrer" aria-label="Abrir TextForge AI no GitHub">↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span>03 / IMAGE GENERATION</span><span class="project-mark">PF</span></div><h3>PixelForge AI</h3><p data-i18n="pixelforgeText">Aplicação de geração de imagens com IA, com interface própria e integração com serviço de inferência.</p><div class="project-bottom"><span>PYTHON · STREAMLIT · FLUX</span><a href="https://github.com/rafahalav/pixelforge-ai" target="_blank" rel="noopener noreferrer" aria-label="Abrir PixelForge AI no GitHub">↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span>04 / DEVELOPER TOOLS</span><span class="project-mark">PR</span></div><h3>PAI Code Reviewer</h3><p data-i18n="reviewerText">Ferramenta de apoio à revisão de código, estruturada em análise, qualidade, desempenho e segurança.</p><div class="project-bottom"><span>PYTHON · CODE REVIEW</span><a href="https://github.com/rafahalav/pai-code-reviewer" target="_blank" rel="noopener noreferrer" aria-label="Abrir PAI Code Reviewer no GitHub">↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span>05 / LANGUAGE LEARNING</span><span class="project-mark">PL</span></div><h3>PAI Lingo</h3><p data-i18n="lingoText">Projeto de aprendizagem de idiomas com recursos de conversação, tradução, gramática e exercícios.</p><div class="project-bottom"><span>LANGUAGE · AI</span><a href="https://github.com/rafahalav/pai-lingo" target="_blank" rel="noopener noreferrer" aria-label="Abrir PAI Lingo no GitHub">↗</a></div></article>
+        <article class="project-card"><div class="project-top"><span>06 / TECHNICAL REPORTS</span><span class="project-mark">ER</span></div><h3>Electric Reports</h3><p data-i18n="electricText">Projeto dedicado à elaboração e organização de relatórios técnicos na área elétrica.</p><div class="project-bottom"><span>ENGINEERING · REPORTS</span><a href="https://github.com/rafahalav/electric-reports" target="_blank" rel="noopener noreferrer" aria-label="Abrir Electric Reports no GitHub">↗</a></div></article>
+      </div>
+      <p class="small-note" data-i18n="projectNote">Descrições resumidas para apresentação inicial. Consulte os repositórios para detalhes técnicos e estado atual de cada projeto.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-panel">
+        <div class="section-kicker">05 / <span data-i18n="contactKicker">CONTATO</span></div>
+        <h2 data-i18n="contactTitle">Tem um desafio em mente?</h2>
+        <p data-i18n="contactText">Vamos conversar sobre sua necessidade e avaliar como posso contribuir.</p>
+        <div class="contact-links">
+          <a href="https://github.com/rafahalav" target="_blank" rel="noopener noreferrer">github.com/rafahalav <span>↗</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">https://linkedin.com/in/rafael-halav-tech <span>↗</span></a>
+          <button id="copyEmail" type="button" data-i18n="emailSoon">rafael.halav.tech@gmail.com</button>
+        </div>
+        <p class="form-note" id="contactFeedback" aria-live="polite" data-i18n="contactNote">O canal de e-mail será configurado quando o endereço profissional for definido.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-name">RAFA HALAV</span><span class="brand-tag">TECH <i>&</i> AI</span></a>
+    <p>© <span id="year"></span> Rafael Halav. <span data-i18n="rights">Todos os direitos reservados.</span></p>
+    <a href="#home" class="back-top" data-i18n="backTop">Voltar ao topo ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
