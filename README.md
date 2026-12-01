@@ -46,3 +46,4 @@ rafael-halav-tech-ai/
 - A troca de idioma funciona no navegador.
 - O formulário de contato ainda não envia mensagens; a seção sinaliza que o canal precisa ser configurado.
 - As descrições dos projetos são resumos editoriais iniciais e devem ser revisadas antes da publicação.
+# rafael-halav-tech-ai
