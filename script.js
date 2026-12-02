@@ -44,9 +44,3 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", "false");
   menuToggle.textContent = "☰";
 }));
-document.getElementById("copyEmail").addEventListener("click", () => {
-  const feedback = document.getElementById("contactFeedback");
-  feedback.textContent = currentLanguage === "pt-BR"
-    ? "Adicione seu endereço profissional no arquivo script.js ou substitua este botão por seu link de contato."
-    : "Add your professional email in script.js or replace this button with your contact link.";
-});
