@@ -48,3 +48,4 @@ rafael-halav-tech-ai/
 - As descrições dos projetos são resumos editoriais iniciais e devem ser revisadas antes da publicação.
 # rafael-halav-tech-ai
 # rafael-halav-tech-ai
+# page-tech-ai
