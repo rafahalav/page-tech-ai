@@ -1,5 +1,13 @@
 # Rafael Halav | Tech & AI
 
+<p align="center">
+  <img
+    src="assets/readme-banner.png"
+    alt="Rafael Halav | Tech & AI"
+    width="100%"
+  />
+</p>
+
 Portfolio profissional bilíngue (Português / Inglês), desenvolvido em HTML, CSS e JavaScript puro.
 
 ## Executar localmente
@@ -15,13 +23,15 @@ Acesse `http://localhost:8000`.
 ## Estrutura
 
 ```text
-rafael-halav-tech-ai/
+page-tech-ai/
 ├── index.html
 ├── styles.css
 ├── script.js
 ├── README.md
 └── assets/
-    └── hero-banner.png
+    ├── hero-banner.png
+    ├── readme-banner.png
+    └── technology-banner.png
 ```
 
 ## Personalização antes da publicação
@@ -46,7 +56,5 @@ rafael-halav-tech-ai/
 - A troca de idioma funciona no navegador.
 - O formulário de contato ainda não envia mensagens; a seção sinaliza que o canal precisa ser configurado.
 - As descrições dos projetos são resumos editoriais iniciais e devem ser revisadas antes da publicação.
-# rafael-halav-tech-ai
-# rafael-halav-tech-ai
 # page-tech-ai
 # page-tech-ai
