@@ -24,14 +24,22 @@ Acesse `http://localhost:8000`.
 
 ```text
 page-tech-ai/
+├── assets/
+│   ├── hero-banner.png
+│   ├── readme-banner.png
+│   ├── technology-banner.png
+│   ├── cipher-audit-banner.png
+│   ├── textforge-banner.png
+│   ├── pixelforge-banner.png
+│   ├── pai-code-reviewer-banner.png
+│   ├── pai-lingo-banner.png
+│   ├── contact-banner.png
+│   └── electric-reports-banner.png
 ├── index.html
 ├── styles.css
 ├── script.js
 ├── README.md
-└── assets/
-    ├── hero-banner.png
-    ├── readme-banner.png
-    └── technology-banner.png
+└── .gitignore
 ```
 
 ## Personalização antes da publicação
