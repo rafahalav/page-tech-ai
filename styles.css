@@ -219,6 +219,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--display)}h1{font-size:clamp(3
   .site-footer p {
     order: 3;
     width: 100%;
+    text-align: center;
   }
 }
 
