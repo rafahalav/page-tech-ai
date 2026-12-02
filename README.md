@@ -34,7 +34,8 @@ page-tech-ai/
 │   ├── pai-code-reviewer-banner.png
 │   ├── pai-lingo-banner.png
 │   ├── contact-banner.png
-│   └── electric-reports-banner.png
+│   ├── electric-reports-banner.png
+│   └── expertise-banner.png
 ├── index.html
 ├── styles.css
 ├── script.js
