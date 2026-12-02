@@ -180,3 +180,58 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--display)}h1{font-size:clamp(3
     transition: none;
   }
 }
+
+/* ==========================================
+   SERVICES — BACKGROUND BANNER
+   ========================================== */
+
+.services {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 55px 38px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 13, 22, .97) 0%,
+      rgba(8, 13, 22, .91) 48%,
+      rgba(8, 13, 22, .72) 100%
+    ),
+    url("assets/services-banner.png") center / cover no-repeat;
+}
+
+.services > * {
+  position: relative;
+  z-index: 1;
+}
+
+.services .section-heading {
+  margin-bottom: 30px;
+}
+
+.services .service-list {
+  background: rgba(8, 13, 22, .30);
+  backdrop-filter: blur(3px);
+  border-radius: 12px;
+}
+
+.services .small-note {
+  margin-top: 22px;
+}
+
+@media (max-width: 680px) {
+  .services {
+    padding: 35px 20px;
+    background-position: 60% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services {
+    scroll-behavior: auto;
+  }
+}
+
