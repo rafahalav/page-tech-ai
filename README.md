@@ -36,7 +36,8 @@ page-tech-ai/
 │   ├── contact-banner.png
 │   ├── electric-reports-banner.png
 │   ├── expertise-banner.png
-│   └── services-banner.png   
+│   ├── services-banner.png
+│   └── footer-banner.png  
 ├── index.html
 ├── styles.css
 ├── script.js
